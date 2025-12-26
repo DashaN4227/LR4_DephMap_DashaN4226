@@ -126,7 +126,7 @@ def save_frame_to_bmp(filename="output.bmp"):
 
 def render_and_save_bmp(depth_map_array, light_position, viewer_position,
                         reflection_model, filename="render.bmp"):
-    """Рендерит один кадр и сохраняет его в BMP без отображения окна"""
+    """Рендерит один кадр и сохраняет его в BMP """
     print("\n" + "=" * 60)
     print("СОЗДАНИЕ BMP ИЗОБРАЖЕНИЯ")
     print("=" * 60)
